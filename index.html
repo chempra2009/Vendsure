@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendsure | Vendor Audit Services</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#333333;background:#ffffff;text-align:center}
+header{padding:24px 16px 8px}
+header img{max-width:640px;width:92%;height:auto;display:block;margin:0 auto}
+hr{border:0;border-top:3px solid #14707a;margin:18px 24px}
+h2{font-family:Georgia,serif;font-weight:normal;color:#222222}
+.guide{font-size:14px;line-height:1.8;padding:0 16px}
+.food{color:#14707a;font-family:Georgia,serif;font-style:italic}
+.cols{display:flex;gap:20px;max-width:1100px;margin:22px auto;text-align:left;padding:0 20px}
+.col{flex:1}
+.col h3{font-family:Georgia,serif;font-weight:normal;font-size:21px;color:#222222;border-bottom:2px solid #14707a;display:inline-block;padding-bottom:4px;margin:0 0 8px 0}
+ul{line-height:1.9;font-size:15px;color:#444444;padding-left:18px;margin-top:4px}
+li::marker{color:#14707a}
+.contactbar{background:#082f57;color:#ffffff;padding:16px;font-family:Georgia,serif;font-size:19px;line-height:1.7}
+.contactbar a{color:#ffffff;text-decoration:none}
+.btns{padding:14px 16px 4px}
+.btn{display:inline-block;margin:6px;padding:12px 18px;border-radius:8px;color:#ffffff;text-decoration:none;font-weight:bold}
+.wa{background:#22b358}
+.call{background:#0b4f6c}
+.mail{background:#555555}
+.booking{background:#f4f7f8;padding:24px 16px 32px}
+.booking p{color:#555555}
+form{max-width:560px;margin:auto;text-align:left}
+label{display:block;margin:12px 0 6px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;border:1px solid #bbbbbb;border-radius:8px;font-size:16px}
+button{width:100%;padding:14px;background:#22b358;color:#ffffff;border:0;border-radius:8px;font-size:18px;font-weight:bold;margin-top:16px}
+footer{padding:14px;color:#666666;font-size:13px}
+@media(max-width:700px){.cols{flex-direction:column}.contactbar{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+<img src="logo.png" alt="Vendsure Vendor Audit Services">
+</header>
+<hr>
+<h2>Audits as per all applicable guidelines</h2>
+<div class="guide">
+<p><strong>🇪🇺 EU GMP • 🇺🇸 US FDA cGMP • ICH Q7 / Q9 / Q10 • PIC/S</strong></p>
+<p>🇦🇪 UAE / Gulf • 🇮🇳 India CDSCO Schedule M • 🇯🇵 Japan PMDA • 🇰🇷 Korea MFDS • 🇨🇦 Canada Health Canada • 🌍 ROW</p>
+<p class="food">Food and Dietary: 🇺🇸 US FDA 21 CFR Part 111 • FSMA • HACCP • ISO 22000 / FSSC 22000 • BRCGS readiness • FSSAI</p>
+</div>
+<hr>
+<section class="cols">
+<div class="col">
+<h3>Vendor Audits</h3>
+<ul>
+<li>Vendor qualification &amp; selection audits</li>
+<li>Routine &amp; for-cause audits</li>
+<li>Pre-approval &amp; regulatory audits</li>
+<li>Raw material, excipient &amp; packaging vendors</li>
+<li>Contract manufacturing &amp; service providers</li>
+<li>Audit planning, execution &amp; reporting</li>
+<li>CAPA review &amp; follow-up</li>
+</ul>
+</div>
+<div class="col">
+<h3>Due Diligence</h3>
+<ul>
+<li>Desk &amp; site due diligence</li>
+<li>Quality system assessment</li>
+<li>Regulatory &amp; compliance review</li>
+<li>Risk assessment &amp; gap analysis</li>
+<li>Documentation &amp; data integrity review</li>
+<li>Final recommendation report</li>
+<li>Supplier performance review</li>
+</ul>
+</div>
+<div class="col">
+<h3>Site Audits</h3>
+<ul>
+<li>GMP site audits (EU / US FDA / PIC/S)</li>
+<li>Quality system &amp; QMS audits</li>
+<li>Warehouse &amp; laboratory audits</li>
+<li>Engineering &amp; utilities review</li>
+<li>Data integrity (ALCOA+) audits</li>
+<li>Mock inspection readiness</li>
+<li>Follow-up &amp; closure verification</li>
+</ul>
+</div>
+</section>
+<div class="contactbar">
+Vendsure | <a href="tel:+918144403252">+91 81444 03252</a> | <a href="mailto:info@vendsure.in">info@vendsure.in</a>
+</div>
+<div class="btns">
+<a class="btn wa" href="https://wa.me/918144403252?text=Hello%20Vendsure%2C%20I%20want%20details" target="_blank">WhatsApp</a>
+<a class="btn call" href="tel:+918144403252">Call Now</a>
+<a class="btn mail" href="mailto:info@vendsure.in">Email</a>
+</div>
+<section class="booking" id="booking">
+<h2>Book an Audit</h2>
+<p>Fill this form. It will open WhatsApp with your details.</p>
+<form onsubmit="sendBooking(event)">
+<label>Your Name</label>
+<input id="name" required>
+<label>Company</label>
+<input id="company">
+<label>Mobile Number</label>
+<input id="mobile" required>
+<label>Audit Type</label>
+<select id="type">
+<option>Vendor Audit</option>
+<option>Due Diligence</option>
+<option>Site Audit</option>
+<option>Other</option>
+</select>
+<label>Preferred Date</label>
+<input id="date" type="date">
+<label>Message</label>
+<textarea id="message" rows="3"></textarea>
+<button type="submit">Book on WhatsApp</button>
+</form>
+</section>
+<footer>© 2026 Vendsure | vendsure.in</footer>
+<script>
+function sendBooking(e){
+e.preventDefault();
+var msg = "Hello Vendsure, I want to book an audit.\n\n"
++ "Name: " + document.getElementById("name").value + "\n"
++ "Company: " + document.getElementById("company").value + "\n"
++ "Mobile: " + document.getElementById("mobile").value + "\n"
++ "Audit Type: " + document.getElementById("type").value + "\n"
++ "Preferred Date: " + document.getElementById("date").value + "\n"
++ "Message: " + document.getElementById("message").value;
+window.open("https://wa.me/918144403252?text=" + encodeURIComponent(msg), "_blank");
+}
+</script>
+</body>
+</html>
